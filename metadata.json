@@ -1,0 +1,6 @@
+{
+  "name": "MR.BOT PRO 6.1",
+  "description": "Responsive crypto paper-trading terminal with live proxied Binance spot data, interactive multi-timeframe candlestick charts, a sortable multi-market scanner, automated TP/SL execution, and equity analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
